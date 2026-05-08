@@ -1,0 +1,49 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Flutter and Dart build output
+.dart_tool/
+**/.dart_tool/
+build/
+**/build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+coverage/
+**/coverage/
+
+# Android and Gradle local output
+.gradle/
+**/.gradle/
+local.properties
+**/local.properties
+key.properties
+**/key.properties
+*.keystore
+*.jks
+
+# Logs and OS/editor noise
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+.claude/settings.local.json
+**/.claude/settings.local.json
+.nested-git-backups/
+repomix-output.xml
+**/repomix-output.xml
+build_log*.txt
+**/build_log*.txt
+full_build_log.txt
+**/full_build_log.txt
+full_flutter_build.txt
+**/full_flutter_build.txt
+git_log_*.txt
+**/git_log_*.txt
